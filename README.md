@@ -2,7 +2,7 @@
 🗺️🏛️📜 这是一个历史考古与 WebGIS 相关的学习资料收藏夹 —— 像是把时空折叠进硬盘，让古老的遗迹在数字地图上重新呼吸。
 
 > **历史考古类 WebGIS 项目集合**  
-> 📍 收集整理：2026-04-04  
+> 📍 收集整理：2026-04-04 ｜ 🔄 最近整理：2026-12-01  
 > 🎯 目标：收集全球历史、考古、文化遗产相关的 WebGIS 开源项目和在线资源
 
 ---
@@ -25,27 +25,30 @@
 
 | 指标 | 数值 |
 |------|------|
-| **总项目数** | 37+ |
-| **中国本土项目** | 11 (30%) |
-| **国际项目** | 26 (70%) |
-| **星标最高** | NYPL Map Vectorizer (⭐605) |
-| **技术栈** | JavaScript (38%), Python (19%), Vue/React (14%), TypeScript (8%), Ruby (8%), R (5%) |
+| **总项目数** | 46+（2026-12 复核后） |
+| **本地已落盘** | 12 个目录 |
+| **中国本土项目** | 12 |
+| **国际项目** | 34 |
+| **星标最高** | Leaflet.markercluster (⭐4174)、NYPL Map Vectorizer (⭐661)、Arches (⭐296) |
+| **技术栈** | JavaScript, Python, TypeScript, Vue/React, Ruby, R, C++ |
 
 ### 项目分类统计
 
 | 类别 | 数量 | 主要技术 | 代表项目 |
 |------|------|----------|----------|
-| 🇨🇳 **中国本土项目** | 11 | Vue, Python, Leaflet | 访古维基、京杭大运河、北京人文地标 |
+| 🇨🇳 **中国本土项目** | 12 | Vue, Python, Leaflet, MapLibre | 访古维基、京杭大运河、china-history-map |
 | 🗺️ **综合资源** | 2 | HTML/Markdown | awesome-historical-maps |
-| 🏛️ **考古数据平台** | 4 | Leaflet.js, OpenLayers | THANADOS, Radiocarbon Dating UK |
-| 🌍 **其他地区项目** | 6 | GeoDjango, Angular | Tamil History, Beacon Island |
+| 🏛️ **考古数据平台** | 6 | Leaflet.js, OpenLayers, Django, PostGIS | **Arches**、**OpenAtlas**、THANADOS |
+| 🌍 **其他地区项目** | 8 | GeoDjango, Angular, OpenLayers | memorymap-toolkit、VietnamMapArchive |
 | 🤖 **AI/计算机视觉** | 2 | TensorFlow, Python | Archaeological Frontend, Turkey-Syria GeoAI |
-| 📦 **文物管理系统** | 2 | .NET, React | Artifact Depot App |
-| 🛠️ **历史地图工具** | 6 | D3.js, Mapbox, ArcGIS | Esri Imagery Explorer, GFW MapBuilder |
-| 🏗️ **古代文明重建** | 2 | C++, SFML | PAX_SAPIENTICA |
+| 📦 **文物/遗产管理系统** | 4 | .NET, React, TypeScript | **Dédalo**、Artifact Depot App |
+| 🛠️ **历史地图工具** | 7 | D3.js, Mapbox, ArcGIS | **Allmaps**、Esri Imagery Explorer、GFW MapBuilder |
+| 🏗️ **古代文明重建 / 3D** | 3 | C++, SFML, WebXR | PAX_SAPIENTICA、**ATON**、Rekrei |
 | 📚 **学术研究** | 6 | Python, R, BERT, LLM | The History Atlas, ArXiv Atlas |
 | 📖 **地理空间教程** | 1 | Jupyter Notebook | Geospatial Course Unitn |
-| 🏛️ **历史地图数字化** | 3 | Ruby, Python, OpenCV | NYPL Map Warper, Map Vectorizer, Building Inspector |
+| 🏛️ **历史地图数字化** | 4 | Ruby, Python, OpenCV | NYPL Map Warper, Map Vectorizer, **Allmaps** |
+
+> 加粗为 2026-12-01 整理时新增收录的项目。
 
 ---
 
@@ -71,70 +74,35 @@
 ## 📁 文件夹结构
 
 ```
-XXX-XXXX\Historical-Archaeology-WebGIS-Collection\
-├── 📂 01-综合资源/                          # 资源列表和 awesome-list
-│   ├── awesome-historical-maps/              # 历史地图资源导航
-│   └── webgis-archaeology-projects/          # 原始项目收集
+Historical-Archaeology-WebGIS-Collection\
 │
-├── 📂 02-考古数据平台/                       # 专业考古数据可视化
-│   ├── thanados/                             # OpenAtlas 考古数据展示
-│   ├── radiocarbon_dating_uk_leaflet/        # 英国放射性碳定年地图
-│   ├── regional-explorer/                    # 区域探索工具
-│   └── GlobalThreatMap/                      # 全球威胁地图
+├── 📂 02-考古数据平台/                       # 跨地区考古数据可视化平台
+│   └── GlobalThreatMap/                      # ✅本地 · 全球威胁地图
 │
-├── 📂 03-古代文明模拟/                       # ABM 和文明模拟
-│   └── PAX_SAPIENTICA/                       # 古代文明 ABM 模拟
+├── 📂 03-中国本土项目/ 🇨🇳                   # 中国历史地图项目
+│   ├── china-history-map/                    # ✅本地 · 中国历史疆域交互图（秦—2024）
+│   └── README.md                             # 中国 11 个项目的索引（部分仅链接）
 │
-├── 📂 04-中国本土项目/ 🇨🇳                   # 中国历史地图项目
-│   ├── paleolithic-ruins-map/                # 中国旧石器时代遗址
-│   ├── ancient-china-map/                    # 古代地图 HTML版
-│   ├── ancient_china_map/                    # 古代地图 Python版
-│   ├── china-ancient-map/                    # 古代地图网页版
-│   ├── ancient_China_literature_map/         # 中国古代文学地图
-│   ├── fangguwiki/                           # 访古维基 - 古建筑地图
-│   ├── beijing-hangzhou-canal-history-modernity/  # 京杭大运河
-│   ├── ChinaVis/                             # 北京人文地标可视化
-│   ├── TombMap/                              # 中国古墓地图
-│   ├── The-Grand-Canal-main/                 # 中国大运河
-│   └── Beijing-Subway-Map/                   # 北京地铁历史地图
+├── 📂 04-地区考古项目/                       # 考古遗址、城市史与区域历史
+│   ├── TombMap/                              # ✅本地 · 中国古墓地图（应用）
+│   ├── The-Grand-Canal-main/                 # ✅本地 · 大运河多页静态站点
+│   ├── Beijing-Subway-Map/                   # ✅本地 · 北京地铁历史地图
+│   ├── memorymap-toolkit/                    # ✅本地 · UCL 历史与遗产交互地图工具
+│   └── VietnamMapArchive-v3-beta/            # ✅本地 · 越南历史地图叠加与故事线
 │
-├── 📂 05-其他地区项目/                       # 其他国家和地区
-│   ├── tamil-history-dashboard/              # 泰米尔历史仪表板
-│   ├── beacon_webmap/                        # Beacon Island 考古
-│   └── submerged_landscapes_world_map/       # 被淹没陆地地图
+├── 📂 07-在线平台参考/                       # 底图、地理编码与配准依赖库
+│   ├── Geocoding-China-Pro/                  # ✅本地 · 中国地理编码
+│   ├── Leaflet.markercluster/                # ✅本地 · 标记聚类
+│   ├── leaflet-tileLayer-baidugaode/         # ✅本地 · 百度/高德图层
+│   ├── leaflet.chinaProvider/                # ✅本地 · 中国底图提供商
+│   └── leafletCN/                            # ✅本地 · 中国 Leaflet 扩展
 │
-├── 📂 06-AI考古工具/                         # AI 和计算机视觉
-│   ├── Archaeological-frontend/              # AI考古遗址制图
-│   └── Turkey-Syria-GeoAI/                   # 考古热点预测AI
-│
-├── 📂 07-文物管理系统/                       # 文物和遗址管理
-│   └── ArtifactDepotApp/                     # 文物管理系统
-│
-├── 📂 08-历史地图数字化/ 🏛️                  # NYPL 数字化工具
-│   ├── nypl-warper/                          # 地图地理配准
-│   ├── map-vectorizer/                       # 地图自动矢量化
-│   └── building-inspector/                   # 建筑数据验证
-│
-├── 📂 09-学术研究工具/                       # 学术研究项目
-│   ├── thehistoryatlas/                      # 学术引用历史地图
-│   ├── ArXivAtlas/                           # 学术论文地理可视化
-│   ├── rnaturalearth/                        # R语言世界地图包
-│   └── USAboundaries/                        # 美国历史边界数据
-│
-├── 📂 10-在线平台参考/                       # 地图工具和参考
-│   ├── Geocoding-China-Pro/                  # 中国地理编码
-│   ├── leaflet-tileLayer-baidugaode/         # 百度高德图层
-│   ├── leaflet.chinaProvider/                # 中国地图提供商
-│   ├── Leaflet.markercluster/                # 标记聚类
-│   └── leafletCN/                            # 中国 Leaflet 扩展
-│
-├── 📂 11-地理空间教程/                       # 教程和学习资源
-│   └── geospatial_course_unitn/              # 特伦托大学课程
-│
-├── 📄 README.md                              # 本文件（主文档）
-├── 📄 PROJECTS.md                            # 快速参考手册
-└── 📄 WebGIS-Archaeology-Projects.md         # 旧版文档（归档）
+├── 📄 README.md                              # 主文档（总索引与整理记录）
+├── 📄 PROJECTS.md                            # 快速参考手册（分类明细）
+└── 📄 LICENSE                                # 许可协议
 ```
+
+> 说明：早前文档里的 01/03/05/06/08/09/10/11 编号目录**从未真正落盘**（01 仅有 3 个未初始化的子模块占位与 2 个未解压 zip，已在 2026-12 整理中清理）。这些类别的项目条目仍然保留在 `PROJECTS.md` 的分类索引中，标为「仅索引」。
 
 ---
 
@@ -154,12 +122,23 @@ git clone --depth 1 https://github.com/AsPJT/PAX_SAPIENTICA.git
 # ========== 中国本土项目 ==========
 git clone --depth 1 https://github.com/beka2nt/paleolithic-ruins-map.git
 git clone --depth 1 https://github.com/stardustman/ancient-china-map.git
-git clone --depth 1 https://github.com/alex-tw-lam/ancient_china_map.git
 git clone --depth 1 https://github.com/digilibspace/china-ancient-map.git
 git clone --depth 1 https://github.com/zhaolianzhou/ancient_China_literature_map.git
 git clone --depth 1 https://github.com/yaqiz/fangguwiki.git
 git clone --depth 1 https://github.com/kirklin/beijing-hangzhou-canal-history-modernity.git
 git clone --depth 1 https://github.com/codeofwhite/ChinaVis.git
+
+# ========== 2026-12 新增：遗产数据平台（体积大，按需克隆） ==========
+# Arches 296★ 文化遗产清单平台，Django + PostGIS，行业事实标准，仓库约 233 MB
+git clone --depth 1 https://github.com/archesproject/arches.git
+# OpenAtlas 105★ 考古/历史/人物志数据库系统，THANADOS 的后端主体，约 76 MB
+git clone --depth 1 https://github.com/craws/OpenAtlas.git
+# Dédalo 51★ 文化遗产与口述史管理系统，约 1.8 GB，慎拉
+git clone --depth 1 https://github.com/dedalia-org/dedalo.git
+# ATON 110★ Web3D/WebXR 文化遗产框架，约 455 MB
+git clone --depth 1 https://github.com/phoenixbf/aton.git
+# Allmaps 153★ IIIF 历史地图地理配准工具链（monorepo，仅索引）
+git clone --depth 1 https://github.com/allmaps/allmaps.git
 
 # ========== NYPL 数字化工具 ==========
 git clone --depth 1 https://github.com/nypl-spacetime/nypl-warper.git
@@ -345,7 +324,7 @@ GDAL/OpenCV          ██                  5%
 **推荐项目：**
 1. [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) - 学习资源
 2. [Leaflet.js](https://leafletjs.com/) - 地图库
-3. [Story Map Journal](https://github.com/Esri/storymap-journal) - 叙事地图模板
+3. [Allmaps](https://github.com/allmaps/allmaps) - IIIF 历史地图叠加与配准（替代已归档的 Story Map Journal）
 
 ### 场景 2：我需要数字化历史地图
 **推荐项目（NYPL Workflow）：**
@@ -394,8 +373,50 @@ GDAL/OpenCV          ██                  5%
 
 ---
 
+## 🧾 2026-12-01 整理记录
+
+本次做了一次完整复核：本地目录逐个清点，索引里 41 个 GitHub 链接逐个查上游活跃度（`stars` / `pushed_at` / `archived`），并按「长期无维护」清理。
+
+### 已删除
+
+| 对象 | 原因 |
+|------|------|
+| 3 个空占位目录（`heurist` / `mars2d` / `mars3d`） | 都是未初始化的 git 子模块（mode 160000、无 `.gitmodules`），磁盘上 0 文件，永远拉不下来 |
+| `idai-field.zip`（29 MB）、`reearth-visualizer.zip`（15 MB） | 未解压的源码压缩包，无法直接阅读或运行，纯占体积 |
+| `alex-tw-lam/ancient_china_map` | 仓库已 404（被删除或改名），属死链 |
+| `46bit/taesp_maps` | 2015 年后无提交，仓库已归档（archived） |
+| `Esri/storymap-journal` | 已归档，由 Allmaps 与 Esri 新版叙事模板取代 |
+| Pelagios Recogito 前端库、Peripleo | 官方标记 deprecated（注意：`recogito.pelagios.org` 在线服务仍可用，故在线平台条目保留） |
+
+### 新增收录（9 个，均核实存在且活跃）
+
+| 项目 | 星标 | 最后推送 | 说明 |
+|------|------|----------|------|
+| [Arches](https://github.com/archesproject/arches) | 296 | 2026-12-01 | Getty 文化遗产清单平台，Django + PostGIS，行业事实标准；此前是本库最大缺口 |
+| [Allmaps](https://github.com/allmaps/allmaps) | 153 | 2026-12-01 | IIIF 历史地图地理配准与叠加工具链（monorepo，仅索引） |
+| [ATON](https://github.com/phoenixbf/aton) | 110 | 2026-11-24 | Web3D/WebXR 文化遗产交互框架 |
+| [OpenAtlas](https://github.com/craws/OpenAtlas) | 105 | 2026-12-01 | 考古/历史/人物志数据库系统，THANADOS 的后端主体（此前只收了前端） |
+| [Dédalo](https://github.com/dedalia-org/dedalo) | 51 | 2026-11-30 | 文化遗产与口述史管理系统，CIDOC CRM 本体 |
+| [memorymap-toolkit](https://github.com/memorymapper/memorymap-toolkit) | 30 | 2026-05-12 | UCL CASA 出品，Django + PostGIS 做历史与遗产交互地图 ✅本地 |
+| [Rekrei](https://github.com/rekrei/rekrei) | 27 | 2024-09-09 | 众包数字重建已消失遗产（摄影测量 + 3D） |
+| [china-history-map](https://github.com/ChanceChen12/china-history-map) | 0 | 2026-06-28 | 中国历史疆域交互图（秦—2024），完整实践了 CHGIS 数据接入 ✅本地 |
+| [VietnamMapArchive v3](https://github.com/VietnamMapArchive/v3-beta) | 2 | 2025-10-15 | OpenLayers + Allmaps 的历史地图叠加、标注与故事线，技术参考价值高 ✅本地 |
+
+其中 Arches、OpenAtlas、Allmaps、ATON、Dédalo、Rekrei 因体积过大（233 MB / 76 MB / 30 MB / 455 MB / 1.8 GB / 59 MB）仅做索引，克隆命令见上方「快速开始」。Allmaps 是含 2,289 个文件的 Turborepo monorepo，vendored 全文只会稀释本库的可读性，按需克隆更合适。
+
+### 判定说明
+
+- **保留但标注**：3 个 `ghybs/*` Leaflet.MarkerCluster 插件（2018–2019 无更新）。这类库属于稳定型依赖，不需要持续提交，因此不按「停维护」删除。
+- **保留**：`napo/geospatial_course_unitn`（2023 课程仓库）作为教程仍有参考价值。
+- **误判澄清**：`ekalinin/github-markdown-toc` 并不在本库索引中，它只是 `Leaflet.markercluster` 上游 README 里提到的文档工具，无需处理。
+
+---
+
 ## 📝 更新日志
 
+- **2026-12-01** - 全面复核：清理 3 个失效子模块占位与 2 个未解压压缩包，移除 4 类死链/归档条目，新增 9 个活跃项目（含 Arches、OpenAtlas、Allmaps 等重大缺口）
+- **2026-12-01** - 重写文件夹结构树，使其与实际落盘一致（修正重复的 `04` 编号），补 `✅本地` 状态标注
+- **2026-12-01** - 修复 README 末尾残留的 Git 合并冲突标记
 - **2026-04-04** - 初始收集，收录 20+ 个项目
 - **2026-04-04** - 添加 11 个中国本土历史地图项目
 - **2026-04-04** - 添加 5 个国际项目（学术研究、卫星影像、森林地图等）
@@ -413,7 +434,5 @@ GDAL/OpenCV          ██                  5%
 
 ---
 
-*最后更新：2026-04-04*  
-*维护者：Lin Qiyu*  
-
->>>>>>> master
+*最后更新：2026-12-01*  
+*维护者：Lin Qiyu*

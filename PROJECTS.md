@@ -66,11 +66,12 @@
 - **克隆**: `git clone --depth 1 https://github.com/stardustman/ancient-china-map.git`
 - **运行**: 直接打开 `index.html`
 
-#### Ancient China Map (Python版)
-- **GitHub**: https://github.com/alex-tw-lam/ancient_china_map
-- **技术**: Python
-- **特点**: 可编程生成历史地图
-- **克隆**: `git clone --depth 1 https://github.com/alex-tw-lam/ancient_china_map.git`
+#### China History Map（中国历史疆域交互图）✅本地
+- **GitHub**: https://github.com/ChanceChen12/china-history-map
+- **技术**: JavaScript + Leaflet + CartoDB 底图
+- **特点**: 覆盖秦—2024，按朝代切换行政区划，同一坐标在不同时代显示不同归属；数据源自哈佛 CHGIS V6
+- **落盘位置**: `03-中国本土项目/china-history-map/`
+- **运行**: 直接打开 `index.html`
 
 #### China Ancient Map
 - **GitHub**: https://github.com/digilibspace/china-ancient-map
@@ -200,6 +201,15 @@
   - 众包历史建筑数据校对
 - **克隆**: `git clone --depth 1 https://github.com/nypl-spacetime/building-inspector.git`
 
+#### Allmaps ⭐153（2026-12 新增）
+- **GitHub**: https://github.com/allmaps/allmaps
+- **官网**: https://allmaps.org/
+- **技术**: TypeScript, IIIF, WebGL
+- **语言**: TypeScript
+- **特点**: 面向 IIIF 影像的历史地图整理、地理配准与叠加浏览工具链；NYPL Warper 的现代替代路线，可与 OpenLayers / Leaflet 直接集成
+- **体积**: 约 30 MB / 2,289 个文件（Turborepo monorepo，仅索引，按需克隆）
+- **克隆**: `git clone --depth 1 https://github.com/allmaps/allmaps.git`
+
 ---
 
 ## 📚 学术研究工具
@@ -265,7 +275,37 @@
 
 ## 🏛️ 考古数据平台
 
-#### awesome-historical-maps ⭐91
+#### Arches ⭐296（2026-12 新增）
+- **GitHub**: https://github.com/archesproject/arches
+- **官网**: https://www.archesproject.org/
+- **技术**: Python, Django, PostGIS, Elasticsearch
+- **特点**: Getty 发起的文化遗产清单与地理数据管理平台，业界事实标准；支持 CIDOC CRM 与自定义图谱建模
+- **体积**: 约 233 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/archesproject/arches.git`
+
+#### OpenAtlas ⭐105（2026-12 新增）
+- **GitHub**: https://github.com/craws/OpenAtlas
+- **官网**: https://openatlas.eu/
+- **技术**: Python, Flask, PostgreSQL/PostGIS, CIDOC CRM
+- **特点**: 复杂考古、历史与人物志数据的 Web 数据库系统，THANADOS 即其展示前端
+- **体积**: 约 76 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/craws/OpenAtlas.git`
+
+#### Dédalo ⭐51（2026-12 新增）
+- **GitHub**: https://github.com/dedalia-org/dedalo
+- **技术**: TypeScript, Node.js, 本体/图数据库
+- **特点**: 文化遗产与口述史管理系统，带词表、本体与开放 API
+- **体积**: 约 1.8 GB（仅索引，慎拉）
+- **克隆**: `git clone --depth 1 https://github.com/dedalia-org/dedalo.git`
+
+#### ATON ⭐110（2026-12 新增）
+- **GitHub**: https://github.com/phoenixbf/aton
+- **技术**: Node.js, Three.js, WebXR
+- **特点**: 面向文化遗产的 Web3D/WebXR 交互框架，可协作、可部署到树莓派
+- **体积**: 约 455 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/phoenixbf/aton.git`
+
+#### awesome-historical-maps ⭐124
 - **GitHub**: https://github.com/stark1tty/awesome-historical-maps
 - **官网**: https://historicmaps.world/
 - **技术**: HTML
@@ -359,13 +399,29 @@
 - **特点**: 印度加尔各答节日地图
 - **克隆**: `git clone --depth 1 https://github.com/Pujo-Atlas-Kolkata/PujoAtlasKol-Web.git`
 
-#### TAESP Maps
-- **GitHub**: https://github.com/46bit/taesp_maps
-- **官网**: http://intarch.ac.uk/journal/issue20/4/4_01.htm
-- **技术**: Leaflet.js
-- **语言**: TeX
-- **状态**: 已归档
-- **克隆**: `git clone --depth 1 https://github.com/46bit/taesp_maps.git`
+#### Memory Map Toolkit ⭐30（2026-12 新增）✅本地
+- **GitHub**: https://github.com/memorymapper/memorymap-toolkit
+- **技术**: Python, Django, PostGIS, Mapbox GL JS
+- **特点**: UCL 高级空间分析中心出品，为历史与遗产主题快速搭建交互地图
+- **落盘位置**: `04-地区考古项目/memorymap-toolkit/`
+- **克隆**: `git clone --depth 1 https://github.com/memorymapper/memorymap-toolkit.git`
+
+#### VietnamMapArchive v3（2026-12 新增）✅本地
+- **GitHub**: https://github.com/VietnamMapArchive/v3-beta
+- **技术**: OpenLayers, Allmaps, Tailwind CSS
+- **特点**: 越南历史地图叠加（叠加/并排/放大镜三种模式）、点线面标注、可导出 GeoJSON 与故事线，纯静态免构建
+- **落盘位置**: `04-地区考古项目/VietnamMapArchive-v3-beta/`
+- **运行**: 直接打开 `index.html`
+
+#### Rekrei ⭐27（2026-12 新增）
+- **GitHub**: https://github.com/rekrei/rekrei
+- **技术**: JavaScript, 摄影测量, WebGL
+- **特点**: 众包数字重建已消失的文化遗产，前后对比浏览
+- **体积**: 约 59 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/rekrei/rekrei.git`
+
+#### TAESP Maps（已移除）
+- 原 GitHub 仓库已于 2015 年后停止更新并归档，2026-12 整理时从索引中移除。
 
 ---
 
@@ -512,10 +568,12 @@ plot(us_states())
 
 ## 📝 更新日志
 
+- **2026-12-01** - 全量复核上游活跃度，移除 4 类失效条目（死链、归档、deprecated），新增 9 个活跃项目（Arches / OpenAtlas / Allmaps / ATON / Dédalo / memorymap-toolkit / Rekrei / china-history-map / VietnamMapArchive）
+- **2026-12-01** - 目录重排：`04-中国本土项目` 改为 `03-中国本土项目`，修复重复编号
 - **2026-04-04** - 初始版本，收录 37+ 个项目
 - **2026-04-04** - 添加详细运行指南和技术栈速查
 
 ---
 
-*最后更新：2026-04-04*  
+*最后更新：2026-12-01*  
 *维护者：Lin Qiyu*
