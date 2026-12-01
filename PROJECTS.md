@@ -44,6 +44,20 @@
 
 ## 🇨🇳 中国本土项目
 
+#### 江山时序 jiangshan-map ⭐9796（2026-12 补录）🥇
+- **GitHub**: https://github.com/DeanChensj/jiangshan-map
+- **官网**: https://deanchen.me/jiangshan-map/
+- **技术**: JavaScript, Leaflet, GeoJSON 时序数据
+- **许可证**: GPL-3.0
+- **特点**:
+  - 中国历史交互地图时间轴，覆盖 403 BCE 至当代
+  - 18 个朝代、200+ 幅疆域快照
+  - 古今地名沿革对照（同一地点在不同朝代的名称与归属）
+  - 古典诗词地理路线可视化
+  - `topic:historical-map` 星标排名第一，1,210 fork
+- **体积**: 约 221 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/DeanChensj/jiangshan-map.git`
+
 ### 古代文明与历史
 
 #### Paleolithic Ruins Map
@@ -275,8 +289,16 @@
 
 ## 🏛️ 考古数据平台
 
-#### Arches ⭐296（2026-12 新增）
-- **GitHub**: https://github.com/archesproject/arches
+#### Heurist ⭐74（2026-12 补录）
+- **GitHub**: https://github.com/HeuristNetwork/heurist
+- **官网**: http://HeuristNetwork.org
+- **技术**: PHP, MySQL, 可自定义记录结构
+- **许可证**: GPL-3.0
+- **特点**: 考古、历史与人文研究用的数据库管理系统，2005 年发布并维护至今（v6 为当前主线），可按研究需求自定义数据模型并直接生成地图与时间轴视图
+- **体积**: 约 288 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/HeuristNetwork/heurist.git`
+
+#### Arches ⭐296（2026-12 新增）- **GitHub**: https://github.com/archesproject/arches
 - **官网**: https://www.archesproject.org/
 - **技术**: Python, Django, PostGIS, Elasticsearch
 - **特点**: Getty 发起的文化遗产清单与地理数据管理平台，业界事实标准；支持 CIDOC CRM 与自定义图谱建模
@@ -476,6 +498,19 @@
 | Georeferencer | https://www.georeferencer.com/ | 在线地图地理配准 |
 | Pelagios Recogito | https://recogito.pelagios.org/ | 历史文本地理标注 |
 
+#### MapStage ⭐547（2026-12 补录）
+- **GitHub**: https://github.com/hopechen067/MapStage
+- **官网**: https://hopechen067.github.io/MapStage/
+- **技术**: MapLibre GL, JavaScript, Agent Skill
+- **许可证**: MIT
+- **特点**:
+  - 为历史题材视频准备的叙事地图舞台
+  - 羊皮纸/古籍质感底图、路线动画、地名标注
+  - 提供 `seek(t)` 逐帧定位与截帧能力，可直接拍摄运镜
+  - `topic:historical-map` 星标排名第二
+- **体积**: 约 45 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/hopechen067/MapStage.git`
+
 ---
 
 ## 📊 技术栈速查
@@ -568,6 +603,7 @@ plot(us_states())
 
 ## 📝 更新日志
 
+- **2026-12-01（第二次）** - 补录 jiangshan-map(9796★)、MapStage(547★)、Heurist(74★)；方法改为 GitHub 搜索 API 按 topic + stars 检索
 - **2026-12-01** - 全量复核上游活跃度，移除 4 类失效条目（死链、归档、deprecated），新增 9 个活跃项目（Arches / OpenAtlas / Allmaps / ATON / Dédalo / memorymap-toolkit / Rekrei / china-history-map / VietnamMapArchive）
 - **2026-12-01** - 目录重排：`04-中国本土项目` 改为 `03-中国本土项目`，修复重复编号
 - **2026-04-04** - 初始版本，收录 37+ 个项目

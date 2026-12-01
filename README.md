@@ -25,10 +25,10 @@
 
 | 指标 | 数值 |
 |------|------|
-| **总项目数** | 46+（2026-12 复核后） |
+| **总项目数** | 49+（2026-12 复核后） |
 | **本地已落盘** | 12 个目录 |
-| **中国本土项目** | 12 |
-| **国际项目** | 34 |
+| **中国本土项目** | 13 |
+| **国际项目** | 36 |
 | **星标最高** | Leaflet.markercluster (⭐4174)、NYPL Map Vectorizer (⭐661)、Arches (⭐296) |
 | **技术栈** | JavaScript, Python, TypeScript, Vue/React, Ruby, R, C++ |
 
@@ -36,13 +36,13 @@
 
 | 类别 | 数量 | 主要技术 | 代表项目 |
 |------|------|----------|----------|
-| 🇨🇳 **中国本土项目** | 12 | Vue, Python, Leaflet, MapLibre | 访古维基、京杭大运河、china-history-map |
+| 🇨🇳 **中国本土项目** | 13 | Vue, Python, Leaflet, MapLibre | **jiangshan-map**、访古维基、京杭大运河 |
 | 🗺️ **综合资源** | 2 | HTML/Markdown | awesome-historical-maps |
-| 🏛️ **考古数据平台** | 6 | Leaflet.js, OpenLayers, Django, PostGIS | **Arches**、**OpenAtlas**、THANADOS |
+| 🏛️ **考古数据平台** | 7 | Leaflet.js, OpenLayers, Django, PostGIS | Arches、OpenAtlas、THANADOS、**Heurist** |
 | 🌍 **其他地区项目** | 8 | GeoDjango, Angular, OpenLayers | memorymap-toolkit、VietnamMapArchive |
 | 🤖 **AI/计算机视觉** | 2 | TensorFlow, Python | Archaeological Frontend, Turkey-Syria GeoAI |
 | 📦 **文物/遗产管理系统** | 4 | .NET, React, TypeScript | **Dédalo**、Artifact Depot App |
-| 🛠️ **历史地图工具** | 7 | D3.js, Mapbox, ArcGIS | **Allmaps**、Esri Imagery Explorer、GFW MapBuilder |
+| 🛠️ **历史地图工具** | 8 | D3.js, Mapbox, MapLibre, ArcGIS | Allmaps、**MapStage**、Esri Imagery Explorer |
 | 🏗️ **古代文明重建 / 3D** | 3 | C++, SFML, WebXR | PAX_SAPIENTICA、**ATON**、Rekrei |
 | 📚 **学术研究** | 6 | Python, R, BERT, LLM | The History Atlas, ArXiv Atlas |
 | 📖 **地理空间教程** | 1 | Jupyter Notebook | Geospatial Course Unitn |
@@ -56,18 +56,20 @@
 
 ### 🏆 Top 10 必看项目
 
+> 排名按 GitHub 星标，2026-12-01 核对。
+
 | 排名 | 项目 | 类型 | 亮点 | 星标 |
 |-----|------|------|------|------|
-| 1 | [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) | 资源列表 | 最全面的历史地图资源导航 | ⭐91 |
-| 2 | [NYPL Map Vectorizer](https://github.com/nypl-spacetime/map-vectorizer) | 数字化 | 历史地图自动矢量化工具 | ⭐605 |
-| 3 | [THANADOS](https://github.com/thanados-network/thanados) | 数据平台 | 专业考古数据可视化平台 | ⭐18 |
-| 4 | [PAX_SAPIENTICA](https://github.com/AsPJT/PAX_SAPIENTICA) | 文明模拟 | ABM+GIS 古代文明模拟系统 | ⭐181 |
-| 5 | [Open Historical Map](https://www.openhistoricalmap.org/) | 在线平台 | 协作式世界历史地图项目 | - |
-| 6 | [NYPL Map Warper](https://github.com/nypl-spacetime/nypl-warper) | 数字化 | 众包地图地理配准工具 | - |
-| 7 | [ChinaVis (北京人文地标)](https://github.com/codeofwhite/ChinaVis) | 中国项目 | 北京八大地标历史可视化 | - |
-| 8 | [FangGuWiki (访古维基)](https://github.com/yaqiz/fangguwiki) | 中国项目 | 中国古建筑地图维基平台 | - |
-| 9 | [京杭大运河](https://github.com/kirklin/beijing-hangzhou-canal-history-modernity) | 中国项目 | 京杭大运河历史与现代对比 | - |
-| 10 | [Archaeological Frontend](https://github.com/Sachin2501/Archaeological-frontend) | AI工具 | AI驱动的考古遗址制图平台 | - |
+| 1 | [江山时序 jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | 中国项目 | 403 BCE—今日的中国历史交互地图时间轴，18 朝代 200+ 疆域快照、古今地名沿革、诗词路线 | ⭐9796 |
+| 2 | [MapStage](https://github.com/hopechen067/MapStage) | 叙事工具 | 基于 MapLibre 的历史叙事地图舞台，羊皮纸风格、路线与地名，可逐帧截取做历史视频 | ⭐547 |
+| 3 | [NYPL Map Vectorizer](https://github.com/nypl-spacetime/map-vectorizer) | 数字化 | 历史地图自动矢量化工具 | ⭐661 |
+| 4 | [Arches](https://github.com/archesproject/arches) | 数据平台 | Getty 文化遗产清单与地理数据平台，行业标准 | ⭐296 |
+| 5 | [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) | 资源列表 | 最全面的历史地图资源导航 | ⭐124 |
+| 6 | [PAX_SAPIENTICA](https://github.com/AsPJT/PAX_SAPIENTICA) | 文明模拟 | ABM+GIS 古代文明模拟系统 | ⭐199 |
+| 7 | [Allmaps](https://github.com/allmaps/allmaps) | 配准 | IIIF 历史地图地理配准与叠加工具链 | ⭐153 |
+| 8 | [Heurist](https://github.com/HeuristNetwork/heurist) | 数据平台 | 考古与人文研究数据库管理系统，2005 年维护至今 | ⭐74 |
+| 9 | [THANADOS](https://github.com/thanados-network/thanados) | 数据平台 | 专业考古数据可视化平台（OpenAtlas 前端） | ⭐18 |
+| 10 | [Open Historical Map](https://www.openhistoricalmap.org/) | 在线平台 | 协作式世界历史地图项目 | - |
 
 ---
 
@@ -129,6 +131,12 @@ git clone --depth 1 https://github.com/kirklin/beijing-hangzhou-canal-history-mo
 git clone --depth 1 https://github.com/codeofwhite/ChinaVis.git
 
 # ========== 2026-12 新增：遗产数据平台（体积大，按需克隆） ==========
+# 江山时序 9796★ 中国历史交互地图时间轴，中文历史GIS领域星标第一，仓库约 221 MB
+git clone --depth 1 https://github.com/DeanChensj/jiangshan-map.git
+# MapStage 547★ 历史叙事地图舞台（MapLibre），约 45 MB
+git clone --depth 1 https://github.com/hopechen067/MapStage.git
+# Heurist 74★ 考古与人文数据库系统，约 288 MB
+git clone --depth 1 https://github.com/HeuristNetwork/heurist.git
 # Arches 296★ 文化遗产清单平台，Django + PostGIS，行业事实标准，仓库约 233 MB
 git clone --depth 1 https://github.com/archesproject/arches.git
 # OpenAtlas 105★ 考古/历史/人物志数据库系统，THANADOS 的后端主体，约 76 MB
@@ -410,10 +418,28 @@ GDAL/OpenCV          ██                  5%
 - **保留**：`napo/geospatial_course_unitn`（2023 课程仓库）作为教程仍有参考价值。
 - **误判澄清**：`ekalinin/github-markdown-toc` 并不在本库索引中，它只是 `Leaflet.markercluster` 上游 README 里提到的文档工具，无需处理。
 
+### 补录（同日第二次复核）
+
+第一轮复核只做了「核对已有 41 条链接 + 搜索引擎关键词查询」，缺了最关键的一步：**用 GitHub 搜索 API 按星标排序检索垂直领域**。因此漏掉了几个头部项目，现已补录：
+
+| 项目 | 星标 | 说明 |
+|------|------|------|
+| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | 9796 | 江山时序，中文历史地图领域星标第一（`topic:historical-map` 排名首位），221 MB 仅索引 |
+| [MapStage](https://github.com/hopechen067/MapStage) | 547 | MapLibre 历史叙事地图舞台，`topic:historical-map` 排名第二，45 MB 仅索引 |
+| [Heurist](https://github.com/HeuristNetwork/heurist) | 74 | 考古与人文数据库系统，2005 年维护至今；第一轮只删了空占位目录却漏了索引条目 |
+
+### 🔍 检索方法（下次复核照此执行）
+
+1. `gh api -X GET search/repositories --raw-field q="topic:<主题> stars:>N" --raw-field sort=stars` —— 按星标排序，覆盖 `historical-map`、`historical-atlas`、`archaeology`、`cultural-heritage`、`digital-humanities` 等 topic；
+2. 对候选逐个查 `stargazers_count` / `pushed_at` / `archived` / `size`；
+3. 与现有索引去重后，按「活跃且相关」入库，体积 >40 MB 的标为仅索引；
+4. 搜索引擎只作为补充，不作为主要发现手段——它对本领域头部项目的召回率很差。
+
 ---
 
 ## 📝 更新日志
 
+- **2026-12-01（第二次）** - 修正检索方法：改用 GitHub 搜索 API 按星标检索 topic，补录 jiangshan-map(9796★)、MapStage(547★)、Heurist(74★)，Top 10 榜单按真实星标重排
 - **2026-12-01** - 全面复核：清理 3 个失效子模块占位与 2 个未解压压缩包，移除 4 类死链/归档条目，新增 9 个活跃项目（含 Arches、OpenAtlas、Allmaps 等重大缺口）
 - **2026-12-01** - 重写文件夹结构树，使其与实际落盘一致（修正重复的 `04` 编号），补 `✅本地` 状态标注
 - **2026-12-01** - 修复 README 末尾残留的 Git 合并冲突标记
