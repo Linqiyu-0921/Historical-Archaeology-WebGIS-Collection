@@ -23,30 +23,27 @@
 
 ## 📊 项目统计概览
 
+<!-- AUTO:STATS:START -->
 | 指标 | 数值 |
 |------|------|
-| **总项目数** | 49+（2026-12 复核后） |
+| **总条目** | 64（GitHub 仓库 43 + 在线平台/馆藏 21） |
 | **本地已落盘** | 12 个目录 |
-| **中国本土项目** | 13 |
-| **国际项目** | 36 |
-| **星标最高** | Leaflet.markercluster (⭐4174)、NYPL Map Vectorizer (⭐661)、Arches (⭐296) |
-| **技术栈** | JavaScript, Python, TypeScript, Vue/React, Ruby, R, C++ |
+| **中国本土项目** | 12 |
+| **星标最高** | 江山时序 jiangshan-map (⭐9797)、Leaflet.markercluster (⭐4174)、NYPL Map Vectorizer (⭐661) |
+| **最后复核** | 2026-12-01 |
 
-### 项目分类统计
+### 分类统计
 
-| 类别 | 数量 | 主要技术 | 代表项目 |
-|------|------|----------|----------|
-| 🇨🇳 **中国本土项目** | 13 | Vue, Python, Leaflet, MapLibre | **jiangshan-map**、访古维基、京杭大运河 |
-| 🗺️ **综合资源** | 2 | HTML/Markdown | awesome-historical-maps |
-| 🏛️ **考古数据平台** | 7 | Leaflet.js, OpenLayers, Django, PostGIS | Arches、OpenAtlas、THANADOS、**Heurist** |
-| 🌍 **其他地区项目** | 8 | GeoDjango, Angular, OpenLayers | memorymap-toolkit、VietnamMapArchive |
-| 🤖 **AI/计算机视觉** | 2 | TensorFlow, Python | Archaeological Frontend, Turkey-Syria GeoAI |
-| 📦 **文物/遗产管理系统** | 4 | .NET, React, TypeScript | **Dédalo**、Artifact Depot App |
-| 🛠️ **历史地图工具** | 8 | D3.js, Mapbox, MapLibre, ArcGIS | Allmaps、**MapStage**、Esri Imagery Explorer |
-| 🏗️ **古代文明重建 / 3D** | 3 | C++, SFML, WebXR | PAX_SAPIENTICA、**ATON**、Rekrei |
-| 📚 **学术研究** | 6 | Python, R, BERT, LLM | The History Atlas, ArXiv Atlas |
-| 📖 **地理空间教程** | 1 | Jupyter Notebook | Geospatial Course Unitn |
-| 🏛️ **历史地图数字化** | 4 | Ruby, Python, OpenCV | NYPL Map Warper, Map Vectorizer, **Allmaps** |
+| 类别 | 条目数 | 星标最高 |
+|------|--------|----------|
+| 🇨🇳 **中国本土项目** | 12 | 江山时序 jiangshan-map |
+| 🏛️ **历史地图数字化** | 4 | NYPL Map Vectorizer |
+| 📚 **学术研究工具** | 6 | rnaturalearth |
+| 🏺 **考古数据平台** | 9 | PAX_SAPIENTICA |
+| 🤖 **AI 考古工具** | 3 | Archaeological Frontend |
+| 🌍 **其他地区项目** | 10 | Pujo Atlas Kolkata |
+| 🛰️ **卫星影像与环境** | 2 | Esri Imagery Explorer Apps |
+<!-- AUTO:STATS:END -->
 
 > 加粗为 2026-12-01 整理时新增收录的项目。
 
@@ -58,51 +55,50 @@
 
 > 排名按 GitHub 星标，2026-12-01 核对。
 
-| 排名 | 项目 | 类型 | 亮点 | 星标 |
+<!-- AUTO:TOP:START -->
+| 排名 | 项目 | 形态 | 亮点 | 星标 |
 |-----|------|------|------|------|
-| 1 | [江山时序 jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | 中国项目 | 403 BCE—今日的中国历史交互地图时间轴，18 朝代 200+ 疆域快照、古今地名沿革、诗词路线 | ⭐9796 |
-| 2 | [MapStage](https://github.com/hopechen067/MapStage) | 叙事工具 | 基于 MapLibre 的历史叙事地图舞台，羊皮纸风格、路线与地名，可逐帧截取做历史视频 | ⭐547 |
-| 3 | [NYPL Map Vectorizer](https://github.com/nypl-spacetime/map-vectorizer) | 数字化 | 历史地图自动矢量化工具 | ⭐661 |
-| 4 | [Arches](https://github.com/archesproject/arches) | 数据平台 | Getty 文化遗产清单与地理数据平台，行业标准 | ⭐296 |
-| 5 | [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) | 资源列表 | 最全面的历史地图资源导航 | ⭐124 |
-| 6 | [PAX_SAPIENTICA](https://github.com/AsPJT/PAX_SAPIENTICA) | 文明模拟 | ABM+GIS 古代文明模拟系统 | ⭐199 |
-| 7 | [Allmaps](https://github.com/allmaps/allmaps) | 配准 | IIIF 历史地图地理配准与叠加工具链 | ⭐153 |
-| 8 | [Heurist](https://github.com/HeuristNetwork/heurist) | 数据平台 | 考古与人文研究数据库管理系统，2005 年维护至今 | ⭐74 |
-| 9 | [THANADOS](https://github.com/thanados-network/thanados) | 数据平台 | 专业考古数据可视化平台（OpenAtlas 前端） | ⭐18 |
-| 10 | [Open Historical Map](https://www.openhistoricalmap.org/) | 在线平台 | 协作式世界历史地图项目 | - |
+| 1 | [江山时序 jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | 应用 | 中国历史交互地图时间轴，403 BCE—今日，18 朝代 200+ 疆域快照 | ⭐9797 |
+| 2 | [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) | 库/插件 | Leaflet 生态最主流的标记聚合插件，海量点位上图必备 | ⭐4174 |
+| 3 | [NYPL Map Vectorizer](https://github.com/nypl-spacetime/map-vectorizer) | 库/插件 | 历史地图自动矢量化：从扫描图提取建筑多边形与图例符号 | ⭐661 |
+| 4 | [MapStage](https://github.com/hopechen067/MapStage) | 平台 | 基于 MapLibre 的历史叙事地图舞台，羊皮纸质感、路线与地名，可逐帧截取做历史视频 | ⭐547 |
+| 5 | [rnaturalearth](https://github.com/ropensci/rnaturalearth) | 库/插件 | 世界地图数据获取和可视化 | ⭐269 |
+| 6 | [leafletCN](https://github.com/lchiffon/leafletCN) | 库/插件 | R 语言 Leaflet 中文扩展，可直接出中国地图 | ⭐200 |
+| 7 | [Catmandu](https://github.com/LibreCat/Catmandu) | 库/插件 | 档案数据处理的专业工具，支持 EAD 格式 | ⭐199 |
+| 8 | [PAX_SAPIENTICA](https://github.com/AsPJT/PAX_SAPIENTICA) | 平台 | ABM+GIS 古代文明模拟 | ⭐199 |
+| 9 | [Allmaps](https://github.com/allmaps/allmaps) | 应用 | 面向 IIIF 影像的历史地图整理、地理配准与叠加浏览工具链；NYPL Warper 的现代替代… | ⭐153 |
+| 10 | [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) | 平台 | 最全面的历史地图资源导航 | ⭐124 |
+<!-- AUTO:TOP:END -->
 
 ---
 
 ## 📁 文件夹结构
 
+<!-- AUTO:TREE:START -->
 ```
-Historical-Archaeology-WebGIS-Collection\
-│
-├── 📂 02-考古数据平台/                       # 跨地区考古数据可视化平台
-│   └── GlobalThreatMap/                      # ✅本地 · 全球威胁地图
-│
-├── 📂 03-中国本土项目/ 🇨🇳                   # 中国历史地图项目
-│   ├── china-history-map/                    # ✅本地 · 中国历史疆域交互图（秦—2024）
-│   └── README.md                             # 中国 11 个项目的索引（部分仅链接）
-│
-├── 📂 04-地区考古项目/                       # 考古遗址、城市史与区域历史
-│   ├── TombMap/                              # ✅本地 · 中国古墓地图（应用）
-│   ├── The-Grand-Canal-main/                 # ✅本地 · 大运河多页静态站点
-│   ├── Beijing-Subway-Map/                   # ✅本地 · 北京地铁历史地图
-│   ├── memorymap-toolkit/                    # ✅本地 · UCL 历史与遗产交互地图工具
-│   └── VietnamMapArchive-v3-beta/            # ✅本地 · 越南历史地图叠加与故事线
-│
-├── 📂 07-在线平台参考/                       # 底图、地理编码与配准依赖库
-│   ├── Geocoding-China-Pro/                  # ✅本地 · 中国地理编码
-│   ├── Leaflet.markercluster/                # ✅本地 · 标记聚类
-│   ├── leaflet-tileLayer-baidugaode/         # ✅本地 · 百度/高德图层
-│   ├── leaflet.chinaProvider/                # ✅本地 · 中国底图提供商
-│   └── leafletCN/                            # ✅本地 · 中国 Leaflet 扩展
-│
-├── 📄 README.md                              # 主文档（总索引与整理记录）
-├── 📄 PROJECTS.md                            # 快速参考手册（分类明细）
-└── 📄 LICENSE                                # 许可协议
+Historical-Archaeology-WebGIS-Collection/
+├── 02-考古数据平台/
+│   └── GlobalThreatMap/
+├── 03-中国本土项目/
+│   └── china-history-map/
+├── 04-地区考古项目/
+│   ├── Beijing-Subway-Map/
+│   ├── memorymap-toolkit/
+│   ├── The-Grand-Canal-main/
+│   ├── TombMap/
+│   └── VietnamMapArchive-v3-beta/
+├── 07-在线平台参考/
+│   ├── Geocoding-China-Pro/
+│   ├── leaflet-tileLayer-baidugaode/
+│   ├── leaflet.chinaProvider/
+│   ├── Leaflet.markercluster/
+│   └── leafletCN/
+├── README.md
+├── PROJECTS.md
+├── projects.json
+└── scripts/build-index.mjs
 ```
+<!-- AUTO:TREE:END -->
 
 > 说明：早前文档里的 01/03/05/06/08/09/10/11 编号目录**从未真正落盘**（01 仅有 3 个未初始化的子模块占位与 2 个未解压 zip，已在 2026-12 整理中清理）。这些类别的项目条目仍然保留在 `PROJECTS.md` 的分类索引中，标为「仅索引」。
 
@@ -437,8 +433,46 @@ GDAL/OpenCV          ██                  5%
 
 ---
 
+## 🧰 维护方式（单一事实源）
+
+本库已改为**数据驱动**：手写文档的时代结束，所有条目存在 `projects.json`，README 的统计表 / 榜单 / 目录树、`PROJECTS.md` 的导航、清单与技术统计都由脚本生成。
+
+```bash
+node scripts/build-index.mjs            # 重新生成所有 AUTO 区块
+node scripts/build-index.mjs --check    # 只校验是否与 json 同步（可接 CI）
+node scripts/build-index.mjs --refresh  # 先拉 GitHub 最新 stars/最后推送/归档状态，再生成
+```
+
+被生成的区块由 `<!-- AUTO:名称:START -->` / `<!-- AUTO:名称:END -->` 包裹，**区块外的手写内容不会被动到**。
+
+### 条目字段
+
+| 字段 | 说明 |
+|------|------|
+| `id` / `name` | 唯一标识与显示名 |
+| `repo` / `url` / `homepage` | 仓库地址；无仓库时填平台网址 |
+| `domain` | 归属分类，对应 `domains` 里的 key |
+| `form` | `app` 应用 / `library` 库插件 / `dataset` 数据集 / `platform` 平台 |
+| `tech` / `language` | 技术栈与主语言 |
+| `stars` / `last_push` / `archived` / `license` / `size_mb` | 由 `--refresh` 自动拉取，不用手填 |
+| `blurb` / `features` | 一句话简介 + 特性列表 |
+| `local_path` | 本地落盘路径；为空表示仅索引 |
+| `run` / `clone` | 运行方式与克隆命令 |
+| `added_at` / `checked_at` | 收录日期 / 最近复核日期 |
+
+### 新增一个项目
+
+1. 在 `projects.json` 的 `projects` 数组里加一条（`repo` 填 `owner/name`）；
+2. 跑 `node scripts/build-index.mjs --refresh`，元数据自动补齐；
+3. `git commit`。
+
+体积策略：**超过 40 MB 的仓库一律 `local_path` 留空**，只在索引里给克隆命令，避免仓库膨胀。
+
+---
+
 ## 📝 更新日志
 
+- **2026-12-01（第三次）** - 迁移为数据驱动：新增 `projects.json`（64 条记录）与 `scripts/build-index.mjs`，README/PROJECTS 的统计、榜单、目录树、清单全部改为生成；补录 6 个「有目录但从未入索引」的项目
 - **2026-12-01（第二次）** - 修正检索方法：改用 GitHub 搜索 API 按星标检索 topic，补录 jiangshan-map(9796★)、MapStage(547★)、Heurist(74★)，Top 10 榜单按真实星标重排
 - **2026-12-01** - 全面复核：清理 3 个失效子模块占位与 2 个未解压压缩包，移除 4 类死链/归档条目，新增 9 个活跃项目（含 Arches、OpenAtlas、Allmaps 等重大缺口）
 - **2026-12-01** - 重写文件夹结构树，使其与实际落盘一致（修正重复的 `04` 编号），补 `✅本地` 状态标注
