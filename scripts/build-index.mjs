@@ -117,6 +117,28 @@ function techBlock() {
   return ["| 主语言/技术 | 项目数 | 占比 |", "|------|--------|------|", ...rows].join("\n");
 }
 
+function regionBlock() {
+  const tally = new Map();
+  for (const p of projects) {
+    const r = p.region || "未标注";
+    if (!tally.has(r)) tally.set(r, []);
+    tally.get(r).push(p);
+  }
+  const total = projects.length;
+  const rows = [...tally.entries()]
+    .sort((a, b) => b[1].length - a[1].length)
+    .map(([k, v]) => {
+      const rep = [...v].sort((a, b) => b.stars - a.stars)[0];
+      const local = v.filter((p) => p.local).length;
+      return `| ${k} | ${v.length} | ${Math.round((v.length / total) * 100)}% | ${local} | ${rep ? rep.name : "-"} |`;
+    });
+  return [
+    "| 地区 | 条目数 | 占比 | 本地落盘 | 代表项目 |",
+    "|------|--------|------|----------|----------|",
+    ...rows,
+  ].join("\n");
+}
+
 function projectsBlock() {
   const out = [];
   for (const d of domains) {
@@ -208,6 +230,7 @@ const TARGETS = [
   { file: "PROJECTS.md", name: "TOPLIST", render: topListBlock },
   { file: "PROJECTS.md", name: "PROJECTS", render: projectsBlock },
   { file: "PROJECTS.md", name: "TECH", render: techBlock },
+  { file: "PROJECTS.md", name: "REGION", render: regionBlock },
 ];
 
 let failed = false;

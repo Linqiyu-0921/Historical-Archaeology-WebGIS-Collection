@@ -12,14 +12,14 @@
 <!-- AUTO:NAV:START -->
 | 分类 | 条目数 | 跳转 |
 |------|--------|------|
-| 🇨🇳 中国本土项目 | 12 | [查看](#中国本土项目) |
+| 🇨🇳 中国本土项目 | 16 | [查看](#中国本土项目) |
 | 🏛️ 历史地图数字化 | 4 | [查看](#历史地图数字化) |
-| 📚 学术研究工具 | 6 | [查看](#学术研究工具) |
-| 🏺 考古数据平台 | 9 | [查看](#考古数据平台) |
+| 📚 学术研究工具 | 9 | [查看](#学术研究工具) |
+| 🏺 考古数据平台 | 10 | [查看](#考古数据平台) |
 | 🤖 AI 考古工具 | 3 | [查看](#ai-考古工具) |
-| 🌍 其他地区项目 | 10 | [查看](#其他地区项目) |
+| 🌍 其他地区项目 | 12 | [查看](#其他地区项目) |
 | 🛰️ 卫星影像与环境 | 2 | [查看](#卫星影像与环境) |
-| 🌐 在线平台与机构收藏 | 18 | [查看](#在线平台与机构收藏) |
+| 🌐 在线平台与机构收藏 | 19 | [查看](#在线平台与机构收藏) |
 <!-- AUTO:NAV:END -->
 
 ---
@@ -33,17 +33,17 @@
 | 2 | [Leaflet.markercluster](#leaflet-markercluster) | 库/插件 | ⭐4174 | Leaflet 生态最主流的标记聚合插件，海量点位上图必备 |
 | 3 | [NYPL Map Vectorizer](#nypl-map-vectorizer) | 库/插件 | ⭐661 | 历史地图自动矢量化：从扫描图提取建筑多边形与图例符号 |
 | 4 | [MapStage](#mapstage) | 平台 | ⭐547 | 基于 MapLibre 的历史叙事地图舞台，羊皮纸质感、路线与地名，可逐帧截取做历史… |
-| 5 | [rnaturalearth](#rnaturalearth) | 库/插件 | ⭐269 | 世界地图数据获取和可视化 |
-| 6 | [leafletCN](#leafletcn) | 库/插件 | ⭐200 | R 语言 Leaflet 中文扩展，可直接出中国地图 |
-| 7 | [Catmandu](#catmandu) | 库/插件 | ⭐199 | 档案数据处理的专业工具，支持 EAD 格式 |
-| 8 | [PAX_SAPIENTICA](#pax_sapientica) | 平台 | ⭐199 | ABM+GIS 古代文明模拟 |
-| 9 | [Allmaps](#allmaps) | 应用 | ⭐153 | 面向 IIIF 影像的历史地图整理、地理配准与叠加浏览工具链；NYPL Warper… |
-| 10 | [awesome-historical-maps](#awesome-historical-maps) | 平台 | ⭐124 | 最全面的历史地图资源导航 |
-| 11 | [ATON](#aton) | 平台 | ⭐110 | 面向文化遗产的 Web3D/WebXR 交互框架，可协作、可部署到树莓派 |
-| 12 | [OpenAtlas](#openatlas) | 平台 | ⭐105 | 复杂考古、历史与人物志数据的 Web 数据库系统，THANADOS 即其展示前端 |
-| 13 | [Heurist](#heurist) | 平台 | ⭐74 | 考古、历史与人文研究用的数据库管理系统，2005 年发布并维护至今（v6 为当前主线… |
-| 14 | [USAboundaries](#usaboundaries) | 库/插件 | ⭐69 | 美国历史边界数据 |
-| 15 | [NYPL Building Inspector](#nypl-building-inspector) | 库/插件 | ⭐63 | 众包校对历史地图矢量化结果的志愿者平台 |
+| 5 | [Arches](#arches) | 平台 | ⭐296 | Getty 发起的文化遗产清单与地理数据管理平台，业界事实标准；支持 CIDOC C… |
+| 6 | [rnaturalearth](#rnaturalearth) | 库/插件 | ⭐269 | 世界地图数据获取和可视化 |
+| 7 | [leafletCN](#leafletcn) | 库/插件 | ⭐200 | R 语言 Leaflet 中文扩展，可直接出中国地图 |
+| 8 | [Catmandu](#catmandu) | 库/插件 | ⭐199 | 档案数据处理的专业工具，支持 EAD 格式 |
+| 9 | [PAX_SAPIENTICA](#pax_sapientica) | 平台 | ⭐199 | ABM+GIS 古代文明模拟 |
+| 10 | [Allmaps](#allmaps) | 应用 | ⭐153 | 面向 IIIF 影像的历史地图整理、地理配准与叠加浏览工具链；NYPL Warper… |
+| 11 | [awesome-historical-maps](#awesome-historical-maps) | 平台 | ⭐124 | 最全面的历史地图资源导航 |
+| 12 | [ATON](#aton) | 平台 | ⭐110 | 面向文化遗产的 Web3D/WebXR 交互框架，可协作、可部署到树莓派 |
+| 13 | [OpenAtlas](#openatlas) | 平台 | ⭐105 | 复杂考古、历史与人物志数据的 Web 数据库系统，THANADOS 即其展示前端 |
+| 14 | [AncientMetagenomeDir](#ancientmetagenomedir) | 数据集 | ⭐88 | 古 DNA 样本与测序数据的标准化目录，考古研究的数据基础设施 |
+| 15 | [Heurist](#heurist) | 平台 | ⭐74 | 考古、历史与人文研究用的数据库管理系统，2005 年发布并维护至今（v6 为当前主线… |
 <!-- AUTO:TOPLIST:END -->
 
 ---
@@ -166,6 +166,40 @@
 - **克隆**: `git clone --depth 1 https://github.com/DeanChensj/jiangshan-map.git`
 - **备注**: 2026-12 补录
 
+#### ChinaAdminDivisonSHP
+- **GitHub**: https://github.com/GaryBikini/ChinaAdminDivisonSHP
+- **技术**: GIS, ESRI Shapefile
+- **特点**: 中国四级行政区划边界矢量数据（省/市/县/乡），古今地图对照的现当代底图
+  - 四级行政区划 SHP
+  - 用于历史地图的行政边界底图
+- **克隆**: `git clone --depth 1 https://github.com/GaryBikini/ChinaAdminDivisonSHP.git`
+- **备注**: 数据是软件之外的第二类资产；379 MB，仅索引
+
+#### CHGIS 中国历史地理信息系统
+- **官网**: https://chgis.fas.harvard.edu/
+- **技术**: 历史 GIS, 时序行政区划数据
+- **特点**: 哈佛费正清中心与复旦史地所共建，公元前 221—1911 年时序府县政区数据；jiangshan-map / CBDB / WHG 的共同数据源
+  - 覆盖秦至清的连续政区时序
+  - 支持按年份查询府县治所与边界
+  - 多个历史地图项目的基础数据
+- **备注**: 机构数据服务，非代码仓库；实测 200
+
+#### 禹贡 · 中国历史地理信息平台
+- **官网**: https://yugong.fudan.edu.cn/
+- **技术**: 历史 GIS, 专题地图
+- **特点**: 复旦大学历史地理研究所官方平台，提供中国历史地理专题数据与在线地图浏览
+  - 复旦史地所权威专题数据
+  - 在线地图浏览与检索
+- **备注**: 实测 200
+
+#### 丝绸之路地理信息系统
+- **官网**: https://silkroad.fudan.edu.cn/
+- **技术**: 历史 GIS, 时空数据
+- **特点**: 复旦大学丝绸之路沿线时空数据平台，路线、节点与历史地理信息的可视化系统
+  - 丝路路线与节点时空数据
+  - 沿线历史地理专题图层
+- **备注**: 实测 200
+
 ---
 
 ## 🏛️ 历史地图数字化
@@ -284,6 +318,36 @@
 - **体积**: 4 MB（仅索引，未落盘）
 - **克隆**: `git clone --depth 1 https://github.com/joshua-stauffer/thehistoryatlas.git`
 
+#### AncientMetagenomeDir ⭐88
+- **GitHub**: https://github.com/SPAAM-community/AncientMetagenomeDir
+- **官网**: http://www.spaam-community.org/AncientMetagenomeDir/
+- **技术**: 数据目录, FAIR 原则
+- **许可证**: CC-BY-4.0
+- **特点**: 古 DNA 样本与测序数据的标准化目录，考古研究的数据基础设施
+  - 跨机构古 DNA 样本索引
+  - 遵循 FAIR 数据原则
+- **体积**: 185 MB（仅索引，未落盘）
+- **克隆**: `git clone --depth 1 https://github.com/SPAAM-community/AncientMetagenomeDir.git`
+- **备注**: 185 MB，仅索引
+
+#### ctv-archaeology
+- **GitHub**: https://github.com/benmarwick/ctv-archaeology
+- **技术**: R, CRAN Task View
+- **语言**: R
+- **特点**: CRAN 考古学任务视图：R 生态考古方法的权威包索引
+  - 按分析方法分类的 R 包清单
+  - 考古统计与建模的工具选型指南
+- **克隆**: `git clone --depth 1 https://github.com/benmarwick/ctv-archaeology.git`
+- **备注**: 1 MB，可直接克隆
+
+#### World Historical Gazetteer
+- **官网**: https://whgazetteer.org/
+- **技术**: 历史地名库, 关联数据
+- **特点**: 全球历史地名关联数据库，把不同来源的地名记录对齐到统一时空框架
+  - 跨数据集的历史地名对齐
+  - 面向数字人文的关联数据服务
+- **备注**: 探测返回 403（反爬），站点正常
+
 ---
 
 ## 🏺 考古数据平台
@@ -368,12 +432,23 @@
 - **体积**: 45 MB（仅索引，未落盘）
 - **克隆**: `git clone --depth 1 https://github.com/bstrock/radiocarbon_dating_uk_leaflet.git`
 
-#### Arches - **GitHub**: https://github.com/archesproject/arches
+#### Arches ⭐296
+- **GitHub**: https://github.com/archesproject/arches
 - **官网**: https://www.archesproject.org/
 - **技术**: Python, Django, PostGIS, Elasticsearch
+- **许可证**: AGPL-3.0
 - **特点**: Getty 发起的文化遗产清单与地理数据管理平台，业界事实标准；支持 CIDOC CRM 与自定义图谱建模
+- **体积**: 234 MB（仅索引，未落盘）
 - **克隆**: `git clone --depth 1 https://github.com/archesproject/arches.git`
-- **备注**: 2026-12 新增
+- **备注**: 2026-12 新增；Getty 文化遗产清单平台
+
+#### ARIADNE 欧洲考古研究基础设施
+- **官网**: https://www.ariadne-infrastructure.eu/
+- **技术**: 研究基础设施, 数据仓储
+- **特点**: 欧洲考古研究基础设施，整合跨国考古数据与数字资源的服务体系
+  - 跨国考古数据仓储与检索
+  - 面向研究者的开放数据服务
+- **备注**: 探测返回 406（反爬），站点正常
 
 ---
 
@@ -487,6 +562,23 @@
 - **落盘位置**: `04-地区考古项目/VietnamMapArchive-v3-beta/`
 - **运行**: 直接打开 `index.html`
 - **备注**: 2026-12 新增
+
+#### ORBIS 斯坦福罗马世界
+- **官网**: https://orbis.stanford.edu/
+- **技术**: 网络分析, 旅行成本模型
+- **特点**: 斯坦福罗马帝国路网与旅行成本模型，历史交通网络建模的经典范例
+  - 罗马世界路网与节点网络
+  - 计算任意两地间的旅行时间与成本
+  - 可导出路径与成本矩阵
+- **备注**: 历史交通建模的方法学参照；实测 200
+
+#### Pleiades 古代世界地名库
+- **官网**: https://pleiades.stoa.org/
+- **技术**: 地名库, 协同编辑
+- **特点**: 古希腊罗马世界的权威地名与遗址地理数据库，众包维护并开放下载
+  - 古典时代遗址与地名的经纬度
+  - 支持开放 API 与批量导出
+- **备注**: 实测 200
 
 ---
 
@@ -631,6 +723,14 @@
 - **落盘位置**: `07-在线平台参考/leafletCN`
 - **备注**: R 生态里少见的中国地图封装
 
+#### Europeana 欧洲数字文化遗产
+- **官网**: https://www.europeana.eu/
+- **技术**: 数字馆藏聚合, 元数据
+- **特点**: 欧洲数字文化遗产聚合平台，提供数千万件馆藏的开放元数据与图像
+  - 跨机构文化遗产元数据聚合
+  - 开放 API 与 IIIF 图像
+- **备注**: 探测返回 403（反爬），站点正常
+
 ---
 <!-- AUTO:PROJECTS:END -->
 
@@ -684,13 +784,13 @@ plot(us_states())
 <!-- AUTO:TECH:START -->
 | 主语言/技术 | 项目数 | 占比 |
 |------|--------|------|
-| JavaScript | 7 | 16% |
-| Python | 6 | 14% |
-| TypeScript | 6 | 14% |
-| Leaflet.js | 5 | 12% |
+| JavaScript | 7 | 15% |
+| Python | 7 | 15% |
+| TypeScript | 6 | 13% |
+| Leaflet.js | 5 | 11% |
 | HTML | 4 | 9% |
-| R | 3 | 7% |
-| Ruby | 2 | 5% |
+| R | 4 | 9% |
+| Ruby | 2 | 4% |
 | Vue | 1 | 2% |
 | Kotlin | 1 | 2% |
 | Vue.js | 1 | 2% |
@@ -701,7 +801,25 @@ plot(us_states())
 | PHP | 1 | 2% |
 | OpenLayers | 1 | 2% |
 | MapLibre GL | 1 | 2% |
+| GIS | 1 | 2% |
+| 数据目录 | 1 | 2% |
 <!-- AUTO:TECH:END -->
+
+### 按地区分类
+
+<!-- AUTO:REGION:START -->
+| 地区 | 条目数 | 占比 | 本地落盘 | 代表项目 |
+|------|--------|------|----------|----------|
+| 全球 | 22 | 29% | 2 | Leaflet.markercluster |
+| 中国 | 21 | 28% | 8 | 江山时序 jiangshan-map |
+| 欧洲 | 14 | 19% | 0 | Catmandu |
+| 美国 | 9 | 12% | 0 | NYPL Map Vectorizer |
+| 英国 | 4 | 5% | 1 | Memory Map Toolkit |
+| 南亚 | 2 | 3% | 0 | Pujo Atlas Kolkata |
+| 中东 | 1 | 1% | 0 | Turkey-Syria GeoAI |
+| 大洋洲 | 1 | 1% | 0 | Beacon Island Webmap |
+| 东南亚 | 1 | 1% | 1 | VietnamMapArchive v3 |
+<!-- AUTO:REGION:END -->
 
 ---
 

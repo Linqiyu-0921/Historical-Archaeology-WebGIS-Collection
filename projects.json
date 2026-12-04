@@ -1,10 +1,21 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-01",
-    "total": 64,
+    "updated": "2026-12-04",
+    "total": 75,
     "note": "单一事实源；README/PROJECTS 由 scripts/build-index.mjs 生成，勿手改生成区块",
-    "local_dirs": 12
+    "local_dirs": 12,
+    "regions": [
+      "东南亚",
+      "中东",
+      "中国",
+      "全球",
+      "南亚",
+      "大洋洲",
+      "欧洲",
+      "美国",
+      "英国"
+    ]
   },
   "domains": [
     {
@@ -89,7 +100,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "ancient-china-map",
@@ -117,7 +129,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "chinavis",
@@ -149,7 +162,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "fangguwiki",
@@ -182,7 +196,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "beijing-hangzhou-canal-history-modernity",
@@ -210,7 +225,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "ancient_china_literature_map",
@@ -238,7 +254,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "beijing-subway-map",
@@ -265,7 +282,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": true
+      "local": true,
+      "region": "中国"
     },
     {
       "id": "china-ancient-map",
@@ -293,7 +311,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "china-history-map",
@@ -321,7 +340,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": true,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "paleolithic-ruins-map",
@@ -349,7 +369,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "the-grand-canal",
@@ -376,7 +397,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": true
+      "local": true,
+      "region": "中国"
     },
     {
       "id": "tombmap",
@@ -403,7 +425,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": true
+      "local": true,
+      "region": "中国"
     },
     {
       "id": "map-vectorizer",
@@ -435,7 +458,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "美国"
     },
     {
       "id": "allmaps",
@@ -463,7 +487,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "building-inspector",
@@ -494,7 +519,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "美国"
     },
     {
       "id": "nypl-warper",
@@ -526,7 +552,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "美国"
     },
     {
       "id": "rnaturalearth",
@@ -554,7 +581,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "catmandu",
@@ -582,7 +610,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "usaboundaries",
@@ -610,7 +639,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "美国"
     },
     {
       "id": "geospatial_course_unitn",
@@ -638,7 +668,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "arxivatlas",
@@ -666,7 +697,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "thehistoryatlas",
@@ -694,7 +726,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "pax_sapientica",
@@ -722,7 +755,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "awesome-historical-maps",
@@ -750,7 +784,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "aton",
@@ -778,7 +813,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "openatlas",
@@ -806,7 +842,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "heurist",
@@ -834,7 +871,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "dedalo",
@@ -862,7 +900,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "thanados",
@@ -890,7 +929,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "欧洲"
     },
     {
       "id": "radiocarbon_dating_uk_leaflet",
@@ -918,13 +958,14 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "英国"
     },
     {
-      "id": "arches-github-https-github-com-archesproject-arches",
-      "name": "Arches - **GitHub**: https://github.com/archesproject/arches",
-      "repo": null,
-      "url": "https://www.archesproject.org/",
+      "id": "arches",
+      "name": "Arches",
+      "repo": "archesproject/arches",
+      "url": "https://github.com/archesproject/arches",
       "domain": "heritage-data",
       "sub": "",
       "form": "platform",
@@ -937,15 +978,17 @@
       "local_path": "",
       "run": "",
       "size_note": "约 233 MB（仅索引，未落盘）",
-      "note": "2026-12 新增",
+      "note": "2026-12 新增；Getty 文化遗产清单平台",
       "added_at": "2026-12-01",
-      "stars": 0,
-      "last_push": "",
-      "license": "",
-      "size_mb": 0,
-      "checked_at": "2026-12-01",
+      "stars": 296,
+      "last_push": "2026-12-04",
+      "license": "AGPL-3.0",
+      "size_mb": 234,
+      "checked_at": "2026-12-04",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "全球",
+      "archived": false
     },
     {
       "id": "archaeological-frontend",
@@ -973,7 +1016,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "artifactdepotapp",
@@ -1001,7 +1045,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "turkey-syria-geoai",
@@ -1029,7 +1074,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中东"
     },
     {
       "id": "pujoatlaskol-web",
@@ -1057,7 +1103,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "南亚"
     },
     {
       "id": "memorymap-toolkit",
@@ -1085,7 +1132,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": true,
-      "archived": false
+      "archived": false,
+      "region": "英国"
     },
     {
       "id": "rekrei",
@@ -1113,7 +1161,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "geoglypha",
@@ -1141,7 +1190,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "beacon_webmap",
@@ -1169,7 +1219,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "大洋洲"
     },
     {
       "id": "globalthreatmap",
@@ -1200,7 +1251,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "local": true,
-      "status": "active"
+      "status": "active",
+      "region": "全球"
     },
     {
       "id": "submerged_landscapes_world_map",
@@ -1228,7 +1280,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "taesp-maps",
@@ -1255,7 +1308,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "欧洲"
     },
     {
       "id": "tamil-history-dashboard",
@@ -1283,7 +1337,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "南亚"
     },
     {
       "id": "v3-beta",
@@ -1311,7 +1366,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": true,
-      "archived": false
+      "archived": false,
+      "region": "东南亚"
     },
     {
       "id": "imagery-explorer-apps",
@@ -1339,7 +1395,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "gfw-mapbuilder",
@@ -1367,7 +1424,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "全球"
     },
     {
       "id": "leaflet-markercluster",
@@ -1398,7 +1456,8 @@
       "size_mb": 6,
       "checked_at": "2026-12-01",
       "local": true,
-      "status": "active"
+      "status": "active",
+      "region": "全球"
     },
     {
       "id": "mapstage",
@@ -1431,7 +1490,8 @@
       "checked_at": "2026-12-01",
       "status": "active",
       "local": false,
-      "archived": false
+      "archived": false,
+      "region": "中国"
     },
     {
       "id": "platform-british-library",
@@ -1458,7 +1518,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "英国"
     },
     {
       "id": "platform-chronoscope-world",
@@ -1485,7 +1546,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "全球"
     },
     {
       "id": "platform-david-rumsey-collection",
@@ -1512,7 +1574,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "美国"
     },
     {
       "id": "geocoding-china-pro",
@@ -1543,7 +1606,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "local": true,
-      "status": "active"
+      "status": "active",
+      "region": "中国"
     },
     {
       "id": "platform-georeferencer",
@@ -1570,7 +1634,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "美国"
     },
     {
       "id": "platform-library-of-congress",
@@ -1597,7 +1662,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "美国"
     },
     {
       "id": "platform-map-warper",
@@ -1624,7 +1690,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "美国"
     },
     {
       "id": "platform-nypl-map-division",
@@ -1651,7 +1718,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "美国"
     },
     {
       "id": "platform-national-library-of-scotland",
@@ -1678,7 +1746,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "英国"
     },
     {
       "id": "platform-old-maps-online",
@@ -1705,7 +1774,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "全球"
     },
     {
       "id": "platform-open-historical-map",
@@ -1732,7 +1802,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "全球"
     },
     {
       "id": "platform-pelagios-recogito",
@@ -1759,7 +1830,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "欧洲"
     },
     {
       "id": "platform-world-historical-atlas",
@@ -1786,7 +1858,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "status": "active",
-      "local": false
+      "local": false,
+      "region": "全球"
     },
     {
       "id": "leaflet-tilelayer-baidugaode",
@@ -1817,7 +1890,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "local": true,
-      "status": "active"
+      "status": "active",
+      "region": "中国"
     },
     {
       "id": "leaflet-chinaprovider",
@@ -1847,7 +1921,8 @@
       "size_mb": 0,
       "checked_at": "2026-12-01",
       "local": true,
-      "status": "active"
+      "status": "active",
+      "region": "中国"
     },
     {
       "id": "leafletcn",
@@ -1878,7 +1953,362 @@
       "size_mb": 4,
       "checked_at": "2026-12-01",
       "local": true,
-      "status": "active"
+      "status": "active",
+      "region": "中国"
+    },
+    {
+      "id": "china-admin-division-shp",
+      "name": "ChinaAdminDivisonSHP",
+      "repo": "GaryBikini/ChinaAdminDivisonSHP",
+      "url": "",
+      "domain": "china",
+      "sub": "",
+      "form": "dataset",
+      "tech": "GIS, ESRI Shapefile",
+      "language": "",
+      "homepage": "",
+      "license": "",
+      "blurb": "中国四级行政区划边界矢量数据（省/市/县/乡），古今地图对照的现当代底图",
+      "features": [
+        "四级行政区划 SHP",
+        "用于历史地图的行政边界底图"
+      ],
+      "clone": "git clone --depth 1 https://github.com/GaryBikini/ChinaAdminDivisonSHP.git",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "数据是软件之外的第二类资产；379 MB，仅索引",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "中国"
+    },
+    {
+      "id": "ancient-metagenome-dir",
+      "name": "AncientMetagenomeDir",
+      "repo": "SPAAM-community/AncientMetagenomeDir",
+      "url": "https://github.com/SPAAM-community/AncientMetagenomeDir",
+      "domain": "research",
+      "sub": "",
+      "form": "dataset",
+      "tech": "数据目录, FAIR 原则",
+      "language": "",
+      "homepage": "http://www.spaam-community.org/AncientMetagenomeDir/",
+      "license": "CC-BY-4.0",
+      "blurb": "古 DNA 样本与测序数据的标准化目录，考古研究的数据基础设施",
+      "features": [
+        "跨机构古 DNA 样本索引",
+        "遵循 FAIR 数据原则"
+      ],
+      "clone": "git clone --depth 1 https://github.com/SPAAM-community/AncientMetagenomeDir.git",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "185 MB，仅索引",
+      "added_at": "2026-12-04",
+      "stars": 88,
+      "last_push": "2026-12-03",
+      "size_mb": 185,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "全球"
+    },
+    {
+      "id": "ctv-archaeology",
+      "name": "ctv-archaeology",
+      "repo": "benmarwick/ctv-archaeology",
+      "url": "",
+      "domain": "research",
+      "sub": "",
+      "form": "dataset",
+      "tech": "R, CRAN Task View",
+      "language": "R",
+      "homepage": "",
+      "license": "",
+      "blurb": "CRAN 考古学任务视图：R 生态考古方法的权威包索引",
+      "features": [
+        "按分析方法分类的 R 包清单",
+        "考古统计与建模的工具选型指南"
+      ],
+      "clone": "git clone --depth 1 https://github.com/benmarwick/ctv-archaeology.git",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "1 MB，可直接克隆",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "全球"
+    },
+    {
+      "id": "chgis",
+      "name": "CHGIS 中国历史地理信息系统",
+      "repo": null,
+      "url": "https://chgis.fas.harvard.edu/",
+      "domain": "china",
+      "sub": "",
+      "form": "dataset",
+      "tech": "历史 GIS, 时序行政区划数据",
+      "language": "",
+      "homepage": "https://chgis.fas.harvard.edu/",
+      "license": "",
+      "blurb": "哈佛费正清中心与复旦史地所共建，公元前 221—1911 年时序府县政区数据；jiangshan-map / CBDB / WHG 的共同数据源",
+      "features": [
+        "覆盖秦至清的连续政区时序",
+        "支持按年份查询府县治所与边界",
+        "多个历史地图项目的基础数据"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "机构数据服务，非代码仓库；实测 200",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "中国"
+    },
+    {
+      "id": "yugong",
+      "name": "禹贡 · 中国历史地理信息平台",
+      "repo": null,
+      "url": "https://yugong.fudan.edu.cn/",
+      "domain": "china",
+      "sub": "",
+      "form": "dataset",
+      "tech": "历史 GIS, 专题地图",
+      "language": "",
+      "homepage": "https://yugong.fudan.edu.cn/",
+      "license": "",
+      "blurb": "复旦大学历史地理研究所官方平台，提供中国历史地理专题数据与在线地图浏览",
+      "features": [
+        "复旦史地所权威专题数据",
+        "在线地图浏览与检索"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "实测 200",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "中国"
+    },
+    {
+      "id": "silkroad-gis",
+      "name": "丝绸之路地理信息系统",
+      "repo": null,
+      "url": "https://silkroad.fudan.edu.cn/",
+      "domain": "china",
+      "sub": "",
+      "form": "dataset",
+      "tech": "历史 GIS, 时空数据",
+      "language": "",
+      "homepage": "https://silkroad.fudan.edu.cn/",
+      "license": "",
+      "blurb": "复旦大学丝绸之路沿线时空数据平台，路线、节点与历史地理信息的可视化系统",
+      "features": [
+        "丝路路线与节点时空数据",
+        "沿线历史地理专题图层"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "实测 200",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "中国"
+    },
+    {
+      "id": "orbis",
+      "name": "ORBIS 斯坦福罗马世界",
+      "repo": null,
+      "url": "https://orbis.stanford.edu/",
+      "domain": "region",
+      "sub": "",
+      "form": "dataset",
+      "tech": "网络分析, 旅行成本模型",
+      "language": "",
+      "homepage": "https://orbis.stanford.edu/",
+      "license": "",
+      "blurb": "斯坦福罗马帝国路网与旅行成本模型，历史交通网络建模的经典范例",
+      "features": [
+        "罗马世界路网与节点网络",
+        "计算任意两地间的旅行时间与成本",
+        "可导出路径与成本矩阵"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "历史交通建模的方法学参照；实测 200",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "欧洲"
+    },
+    {
+      "id": "pleiades",
+      "name": "Pleiades 古代世界地名库",
+      "repo": null,
+      "url": "https://pleiades.stoa.org/",
+      "domain": "region",
+      "sub": "",
+      "form": "dataset",
+      "tech": "地名库, 协同编辑",
+      "language": "",
+      "homepage": "https://pleiades.stoa.org/",
+      "license": "",
+      "blurb": "古希腊罗马世界的权威地名与遗址地理数据库，众包维护并开放下载",
+      "features": [
+        "古典时代遗址与地名的经纬度",
+        "支持开放 API 与批量导出"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "实测 200",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "欧洲"
+    },
+    {
+      "id": "whg",
+      "name": "World Historical Gazetteer",
+      "repo": null,
+      "url": "https://whgazetteer.org/",
+      "domain": "research",
+      "sub": "",
+      "form": "dataset",
+      "tech": "历史地名库, 关联数据",
+      "language": "",
+      "homepage": "https://whgazetteer.org/",
+      "license": "",
+      "blurb": "全球历史地名关联数据库，把不同来源的地名记录对齐到统一时空框架",
+      "features": [
+        "跨数据集的历史地名对齐",
+        "面向数字人文的关联数据服务"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "探测返回 403（反爬），站点正常",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "全球"
+    },
+    {
+      "id": "europeana",
+      "name": "Europeana 欧洲数字文化遗产",
+      "repo": null,
+      "url": "https://www.europeana.eu/",
+      "domain": "online",
+      "sub": "",
+      "form": "dataset",
+      "tech": "数字馆藏聚合, 元数据",
+      "language": "",
+      "homepage": "https://www.europeana.eu/",
+      "license": "",
+      "blurb": "欧洲数字文化遗产聚合平台，提供数千万件馆藏的开放元数据与图像",
+      "features": [
+        "跨机构文化遗产元数据聚合",
+        "开放 API 与 IIIF 图像"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "探测返回 403（反爬），站点正常",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "欧洲"
+    },
+    {
+      "id": "ariadne",
+      "name": "ARIADNE 欧洲考古研究基础设施",
+      "repo": null,
+      "url": "https://www.ariadne-infrastructure.eu/",
+      "domain": "heritage-data",
+      "sub": "",
+      "form": "dataset",
+      "tech": "研究基础设施, 数据仓储",
+      "language": "",
+      "homepage": "https://www.ariadne-infrastructure.eu/",
+      "license": "",
+      "blurb": "欧洲考古研究基础设施，整合跨国考古数据与数字资源的服务体系",
+      "features": [
+        "跨国考古数据仓储与检索",
+        "面向研究者的开放数据服务"
+      ],
+      "clone": "",
+      "local_path": "",
+      "run": "",
+      "size_note": "",
+      "note": "探测返回 406（反爬），站点正常",
+      "added_at": "2026-12-04",
+      "stars": 0,
+      "last_push": "",
+      "size_mb": 0,
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "local": false,
+      "archived": false,
+      "region": "欧洲"
     }
   ]
 }

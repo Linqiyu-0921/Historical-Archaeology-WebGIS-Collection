@@ -26,22 +26,22 @@
 <!-- AUTO:STATS:START -->
 | 指标 | 数值 |
 |------|------|
-| **总条目** | 64（GitHub 仓库 43 + 在线平台/馆藏 21） |
+| **总条目** | 75（GitHub 仓库 47 + 在线平台/馆藏 28） |
 | **本地已落盘** | 12 个目录 |
-| **中国本土项目** | 12 |
+| **中国本土项目** | 16 |
 | **星标最高** | 江山时序 jiangshan-map (⭐9797)、Leaflet.markercluster (⭐4174)、NYPL Map Vectorizer (⭐661) |
-| **最后复核** | 2026-12-01 |
+| **最后复核** | 2026-12-04 |
 
 ### 分类统计
 
 | 类别 | 条目数 | 星标最高 |
 |------|--------|----------|
-| 🇨🇳 **中国本土项目** | 12 | 江山时序 jiangshan-map |
+| 🇨🇳 **中国本土项目** | 16 | 江山时序 jiangshan-map |
 | 🏛️ **历史地图数字化** | 4 | NYPL Map Vectorizer |
-| 📚 **学术研究工具** | 6 | rnaturalearth |
-| 🏺 **考古数据平台** | 9 | PAX_SAPIENTICA |
+| 📚 **学术研究工具** | 9 | rnaturalearth |
+| 🏺 **考古数据平台** | 10 | Arches |
 | 🤖 **AI 考古工具** | 3 | Archaeological Frontend |
-| 🌍 **其他地区项目** | 10 | Pujo Atlas Kolkata |
+| 🌍 **其他地区项目** | 12 | Pujo Atlas Kolkata |
 | 🛰️ **卫星影像与环境** | 2 | Esri Imagery Explorer Apps |
 <!-- AUTO:STATS:END -->
 
@@ -62,12 +62,12 @@
 | 2 | [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) | 库/插件 | Leaflet 生态最主流的标记聚合插件，海量点位上图必备 | ⭐4174 |
 | 3 | [NYPL Map Vectorizer](https://github.com/nypl-spacetime/map-vectorizer) | 库/插件 | 历史地图自动矢量化：从扫描图提取建筑多边形与图例符号 | ⭐661 |
 | 4 | [MapStage](https://github.com/hopechen067/MapStage) | 平台 | 基于 MapLibre 的历史叙事地图舞台，羊皮纸质感、路线与地名，可逐帧截取做历史视频 | ⭐547 |
-| 5 | [rnaturalearth](https://github.com/ropensci/rnaturalearth) | 库/插件 | 世界地图数据获取和可视化 | ⭐269 |
-| 6 | [leafletCN](https://github.com/lchiffon/leafletCN) | 库/插件 | R 语言 Leaflet 中文扩展，可直接出中国地图 | ⭐200 |
-| 7 | [Catmandu](https://github.com/LibreCat/Catmandu) | 库/插件 | 档案数据处理的专业工具，支持 EAD 格式 | ⭐199 |
-| 8 | [PAX_SAPIENTICA](https://github.com/AsPJT/PAX_SAPIENTICA) | 平台 | ABM+GIS 古代文明模拟 | ⭐199 |
-| 9 | [Allmaps](https://github.com/allmaps/allmaps) | 应用 | 面向 IIIF 影像的历史地图整理、地理配准与叠加浏览工具链；NYPL Warper 的现代替代… | ⭐153 |
-| 10 | [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) | 平台 | 最全面的历史地图资源导航 | ⭐124 |
+| 5 | [Arches](https://github.com/archesproject/arches) | 平台 | Getty 发起的文化遗产清单与地理数据管理平台，业界事实标准；支持 CIDOC CRM 与自定… | ⭐296 |
+| 6 | [rnaturalearth](https://github.com/ropensci/rnaturalearth) | 库/插件 | 世界地图数据获取和可视化 | ⭐269 |
+| 7 | [leafletCN](https://github.com/lchiffon/leafletCN) | 库/插件 | R 语言 Leaflet 中文扩展，可直接出中国地图 | ⭐200 |
+| 8 | [Catmandu](https://github.com/LibreCat/Catmandu) | 库/插件 | 档案数据处理的专业工具，支持 EAD 格式 | ⭐199 |
+| 9 | [PAX_SAPIENTICA](https://github.com/AsPJT/PAX_SAPIENTICA) | 平台 | ABM+GIS 古代文明模拟 | ⭐199 |
+| 10 | [Allmaps](https://github.com/allmaps/allmaps) | 应用 | 面向 IIIF 影像的历史地图整理、地理配准与叠加浏览工具链；NYPL Warper 的现代替代… | ⭐153 |
 <!-- AUTO:TOP:END -->
 
 ---
@@ -456,6 +456,7 @@ node scripts/build-index.mjs --refresh  # 先拉 GitHub 最新 stars/最后推�
 | `tech` / `language` | 技术栈与主语言 |
 | `stars` / `last_push` / `archived` / `license` / `size_mb` | 由 `--refresh` 自动拉取，不用手填 |
 | `blurb` / `features` | 一句话简介 + 特性列表 |
+| `region` | 地理覆盖范围：中国 / 美国 / 英国 / 欧洲 / 全球 / 南亚 / 东南亚 / 中东 / 大洋洲，用于「按地区分类」统计 |
 | `local_path` | 本地落盘路径；为空表示仅索引 |
 | `run` / `clone` | 运行方式与克隆命令 |
 | `added_at` / `checked_at` | 收录日期 / 最近复核日期 |
@@ -472,6 +473,7 @@ node scripts/build-index.mjs --refresh  # 先拉 GitHub 最新 stars/最后推�
 
 ## 📝 更新日志
 
+- **2026-12-04** - 补齐 `form: dataset` 分类（11 条：中国行政区划 SHP、AncientMetagenomeDir、CHGIS、禹贡、丝绸之路 GIS、ORBIS、Pleiades、WHG 等）与 `region` 字段（9 个地区）；修复 Arches 条目被解析污染的 name/repo；新增「按地区分类」生成区块
 - **2026-12-01（第三次）** - 迁移为数据驱动：新增 `projects.json`（64 条记录）与 `scripts/build-index.mjs`，README/PROJECTS 的统计、榜单、目录树、清单全部改为生成；补录 6 个「有目录但从未入索引」的项目
 - **2026-12-01（第二次）** - 修正检索方法：改用 GitHub 搜索 API 按星标检索 topic，补录 jiangshan-map(9796★)、MapStage(547★)、Heurist(74★)，Top 10 榜单按真实星标重排
 - **2026-12-01** - 全面复核：清理 3 个失效子模块占位与 2 个未解压压缩包，移除 4 类死链/归档条目，新增 9 个活跃项目（含 Arches、OpenAtlas、Allmaps 等重大缺口）
